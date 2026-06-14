@@ -1,0 +1,41 @@
+Unnamed: 0,User_ID,Age,Gender,Location,Income,Interests,Last_Login_Days_Ago,Purchase_Frequency,Average_Order_Value,Total_Spending,Product_Category_Preference,Time_Spent_on_Site_Minutes,Pages_Viewed,Newsletter_Subscription
+521,#522,25,Male,Urban,101835,Travel,14,8,83,947,Electronics,60,37,False
+737,#738,38,Male,Suburban,105436,Fashion,17,1,19,4242,Apparel,333,29,True
+740,#741,34,Male,Urban,111170,Fashion,20,1,117,1745,Books,55,33,False
+660,#661,38,Female,Suburban,95948,Travel,3,9,35,854,Health & Beauty,476,41,True
+411,#412,61,Female,Rural,84166,Sports,5,3,80,3358,Health & Beauty,538,38,False
+678,#679,40,Female,Suburban,71875,Travel,28,1,192,4295,Apparel,533,9,True
+626,#627,21,Female,Suburban,92237,Food,25,6,153,1852,Electronics,166,26,True
+513,#514,29,Male,Urban,97275,Travel,18,0,136,3442,Health & Beauty,431,3,True
+859,#860,43,Male,Suburban,42207,Sports,25,6,81,4976,Health & Beauty,545,7,False
+136,#137,43,Male,Urban,25469,Travel,10,2,193,2633,Apparel,545,37,False
+811,#812,37,Male,Rural,88336,Fashion,17,7,60,3583,Home & Kitchen,416,32,False
+76,#77,25,Male,Suburban,43705,Fashion,1,7,135,4402,Electronics,274,16,True
+636,#637,36,Male,Suburban,91678,Travel,12,2,52,1232,Health & Beauty,427,36,False
+973,#974,23,Female,Rural,70583,Sports,4,8,37,918,Apparel,77,34,True
+938,#939,38,Female,Urban,125848,Travel,19,8,169,3329,Health & Beauty,229,16,False
+899,#900,27,Female,Suburban,87411,Food,3,8,38,2211,Books,495,41,True
+280,#281,28,Female,Suburban,86707,Fashion,27,4,141,2479,Home & Kitchen,183,41,True
+883,#884,31,Female,Urban,84089,Fashion,15,2,63,1296,Books,517,12,False
+761,#762,18,Female,Suburban,108668,Sports,4,6,91,2863,Apparel,248,6,True
+319,#320,44,Male,Rural,149350,Fashion,9,6,80,4375,Health & Beauty,210,38,True
+549,#550,49,Male,Urban,65096,Travel,15,7,177,2684,Home & Kitchen,316,47,True
+174,#175,28,Male,Rural,143379,Food,13,7,125,674,Electronics,313,16,True
+371,#372,57,Female,Suburban,128575,Travel,6,3,47,1289,Apparel,269,33,False
+527,#528,58,Male,Suburban,46475,Technology,23,8,175,2372,Health & Beauty,25,44,True
+210,#211,49,Female,Suburban,39715,Travel,25,6,10,518,Electronics,111,7,False
+235,#236,46,Female,Suburban,21431,Sports,15,0,31,4789,Electronics,522,13,True
+101,#102,41,Male,Urban,139119,Food,15,9,26,4061,Home & Kitchen,291,9,False
+986,#987,54,Male,Rural,56788,Technology,28,9,175,2615,Home & Kitchen,77,29,False
+902,#903,56,Male,Suburban,89569,Technology,16,6,113,3835,Electronics,437,42,True
+947,#948,26,Male,Suburban,119932,Fashion,17,7,198,3777,Apparel,342,5,False
+346,#347,52,Male,Urban,34357,Food,25,5,191,4454,Health & Beauty,332,7,True
+139,#140,44,Male,Suburban,144086,Sports,14,0,81,255,Home & Kitchen,446,35,True
+621,#622,39,Female,Rural,87990,Technology,5,0,138,3359,Electronics,449,29,False
+499,#500,50,Female,Suburban,36154,Food,19,0,124,3370,Books,574,13,False
+370,#371,34,Female,Urban,57823,Food,3,9,26,1193,Books,365,40,True
+198,#199,58,Male,Rural,82812,Fashion,11,7,17,443,Books,49,31,True
+687,#688,41,Male,Suburban,132728,Travel,4,8,53,4116,Home & Kitchen,506,6,False
+584,#585,33,Female,Suburban,75296,Fashion,2,6,189,2658,Apparel,74,34,False
+901,#902,34,Male,Urban,66737,Travel,2,5,99,869,Home & Kitchen,425,39,False
+59,#60,53,Female,Rural,56751,Food,26,8,139,3899,Apparel,156,48,False

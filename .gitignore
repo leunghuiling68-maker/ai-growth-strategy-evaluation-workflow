@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Env
+clean_env/
+
+# VSCode
+.vscode/
+
+# Environment
+.env
+
+# Database
+*.db
+
+# Backup Files
+*副本*
+*- 副本.py
+*- 副本.csv
+*- 副本.txt
+*- 副本.env
+
+# System
+.DS_Store
+Thumbs.db
+
+# Nested old project copy
+ecom_growth_agent/
